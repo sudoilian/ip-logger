@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1520856476778893323/eub_CPY7V_xU5f8Vomj0G8wUyPKNkAjbPR-WrPulUn9N4rmiDb-QOmE7nTz8GmNtxusb",
-    "image": "https://cdn.discordapp.com/attachments/807674425821888562/1506961236204716062/6e22562bc1912a90d0403cb5a9b13844.png?ex=6a424384&is=6a40f204&hm=caa2546c372ed77734bfd7035d35e88f6a43201f41f2084d4ab291f28c65b475", # You can also have a custom image by using a URL argument
+    "image": "https://paradox.cfjlab.fr/wp-content/uploads/sites/17/2020/01/meme-fevrier-2017-1.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
