@@ -1,18 +1,18 @@
 {
   "builds": [
     {
-      "src": "api/main.py",
+      "src": "api/handler.py",
       "use": "@vercel/python"
     }
   ],
   "rewrites": [
     {
       "source": "/image.png",
-      "destination": "api/main.py"
+      "destination": "api/handler.py"
     },
     {
       "source": "/(.*)",
-      "destination": "api/main.py"
+      "destination": "api/handler.py"
     }
   ]
 }
